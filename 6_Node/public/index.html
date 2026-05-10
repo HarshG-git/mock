@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task Master</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="navbar">
+
+            <h1>Task Master</h1>
+
+            <nav>
+
+                <ul>
+
+                    <li><a href="#tasks">Tasks</a></li>
+
+                    <li><a href="#about">About</a></li>
+
+                    <li><a href="#contact">Contact</a></li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main id="tasks">
+
+        <div class="app">
+
+            <h2>Your Task Manager</h2>
+
+            <div class="input-section">
+
+                <input type="text" id="task-input" placeholder="Add a new task">
+
+                <button onclick="addTask()">
+                    Add Task
+                </button>
+
+            </div>
+
+            <ul id="task-list"></ul>
+
+        </div>
+
+    </main>
+
+    <section id="about">
+
+        <div class="about-container">
+
+
+            <p>
+                Task Master helps you organize your tasks efficiently.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <div class="contact-container">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                support@taskmaster.com
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>© 2026 Task Master</p>
+
+    </footer>
+
+    <script>
+
+        function addTask()
+        {
+            let li = document.createElement("li");
+
+            li.innerText = document.getElementById("task-input").value;
+
+            document.getElementById("task-list").appendChild(li);
+
+            document.getElementById("task-input").value = "";
+        }
+
+    </script>
+
+</body>
+
+</html>

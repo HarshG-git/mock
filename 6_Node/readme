@@ -1,0 +1,15 @@
+npm init -y
+
+npm install express
+
+node index.js
+
+
+
+TaskMaster/
+│
+├── index.js
+│
+└── public/
+    ├── index.html
+    └── styles.css

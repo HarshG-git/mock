@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Rental Website</title>
+
+    <!-- jQuery Mobile CSS -->
+    <link rel="stylesheet"
+    href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+
+    <!-- jQuery Library -->
+    <script
+    src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+    <!-- jQuery Mobile JS -->
+    <script
+    src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+
+        body
+        {
+            font-family: Arial;
+        }
+
+        .banner
+        {
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: white;
+        }
+
+        .car-box
+        {
+            border: 1px solid gray;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 10px;
+            background-color: #f4f4f4;
+        }
+
+        .price
+        {
+            color: green;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .footer-text
+        {
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- HOME PAGE -->
+<div data-role="page" id="home">
+
+    <!-- Header -->
+    <div data-role="header" data-theme="b">
+        <h1>QuickCar Rentals</h1>
+    </div>
+
+    <!-- Content -->
+    <div role="main" class="ui-content">
+
+        <div class="banner">
+            <h2>Rent Your Dream Car</h2>
+            <p>Affordable and Fast Car Rentals</p>
+        </div>
+
+        <h3>Available Cars</h3>
+
+        <!-- Car 1 -->
+        <div class="car-box">
+            <h3>Hyundai Creta</h3>
+            <p>Comfortable SUV for family trips.</p>
+            <p class="price">₹2500 / Day</p>
+
+            <a href="#booking"
+            class="ui-btn ui-btn-b ui-corner-all">
+            Book Now
+            </a>
+        </div>
+
+        <!-- Car 2 -->
+        <div class="car-box">
+            <h3>Maruti Swift</h3>
+            <p>Best for city driving and mileage.</p>
+            <p class="price">₹1500 / Day</p>
+
+            <a href="#booking"
+            class="ui-btn ui-btn-b ui-corner-all">
+            Book Now
+            </a>
+        </div>
+
+        <!-- Car 3 -->
+        <div class="car-box">
+            <h3>Toyota Fortuner</h3>
+            <p>Luxury SUV with premium comfort.</p>
+            <p class="price">₹5000 / Day</p>
+
+            <a href="#booking"
+            class="ui-btn ui-btn-b ui-corner-all">
+            Book Now
+            </a>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div data-role="footer" data-theme="b">
+        <h4 class="footer-text">
+            © 2026 QuickCar Rentals
+        </h4>
+    </div>
+
+</div>
+
+
+
+
+
+<!-- BOOKING PAGE -->
+<div data-role="page" id="booking">
+
+    <!-- Header -->
+    <div data-role="header" data-theme="b">
+        <h1>Book a Car</h1>
+    </div>
+
+    <!-- Content -->
+    <div role="main" class="ui-content">
+
+        <form>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name">
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone">
+
+            <label for="car">Select Car:</label>
+
+            <select id="car">
+
+                <option>Hyundai Creta</option>
+
+                <option>Maruti Swift</option>
+
+                <option>Toyota Fortuner</option>
+
+            </select>
+
+            <label for="days">Number of Days:</label>
+            <input type="number" id="days">
+
+            <a href="#success"
+            class="ui-btn ui-btn-b ui-corner-all">
+            Confirm Booking
+            </a>
+
+        </form>
+
+    </div>
+
+    <!-- Footer -->
+    <div data-role="footer" data-theme="b">
+        <h4 class="footer-text">
+            Safe & Trusted Service
+        </h4>
+    </div>
+
+</div>
+
+
+
+
+
+
+<!-- SUCCESS PAGE -->
+<div data-role="page" id="success">
+
+    <!-- Header -->
+    <div data-role="header" data-theme="b">
+        <h1>Booking Successful</h1>
+    </div>
+
+    <!-- Content -->
+    <div role="main" class="ui-content">
+
+        <h2>Thank You!</h2>
+
+        <p>
+            Your car booking has been confirmed.
+        </p>
+
+        <a href="#home"
+        class="ui-btn ui-btn-b ui-corner-all">
+        Back to Home
+        </a>
+
+    </div>
+
+    <!-- Footer -->
+    <div data-role="footer" data-theme="b">
+        <h4 class="footer-text">
+            Visit Again
+        </h4>
+    </div>
+
+</div>
+
+</body>
+</html>

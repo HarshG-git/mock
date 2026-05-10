@@ -1,0 +1,21 @@
+cd Desktop
+
+mkdir StudentApp
+cd StudentApp
+
+touch index.html
+
+git init
+
+git add .
+
+git status
+
+git commit -m "First commit"
+
+git branch -M main
+
+git remote add origin https://github.com/yourusername/StudentApp.git
+
+git push -u origin main
+

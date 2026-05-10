@@ -1,0 +1,116 @@
+body
+{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background-color: #eaf2f8;
+}
+
+/* Registration Form */
+
+.form-box
+{
+    width: 350px;
+    background-color: white;
+    padding: 25px;
+    margin: 80px auto;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px lightgray;
+}
+
+h2
+{
+    text-align: center;
+    color: #2e4053;
+}
+
+label
+{
+    display: block;
+    margin-top: 12px;
+    color: #34495e;
+    font-weight: bold;
+}
+
+input
+{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #95a5a6;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input:focus
+{
+    border: 1px solid #3498db;
+    outline: none;
+}
+
+button
+{
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button:hover
+{
+    background-color: #2980b9;
+}
+
+.footer-text
+{
+    text-align: center;
+    margin-top: 15px;
+    color: #566573;
+}
+
+.footer-text a
+{
+    color: #3498db;
+    text-decoration: none;
+}
+
+/* Table Page */
+
+.table-box
+{
+    width: 80%;
+    margin: 50px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px lightgray;
+}
+
+table
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th
+{
+    background-color: #3498db;
+    color: white;
+}
+
+th, td
+{
+    border: 1px solid #d5d8dc;
+    padding: 10px;
+    text-align: center;
+}
+
+
+tr:hover
+{
+    background-color: #d6eaf8;
+}

@@ -1,0 +1,67 @@
+DOCKER PRACTICAL – STEP BY STEP
+
+Step 1: Install Docker
+sudo apt install docker.io
+
+
+Step 2: Check Docker Version
+docker -v
+
+
+Step 3: Check Available Docker Images
+sudo docker images
+
+
+Step 4: Check Running Containers
+sudo docker ps
+
+
+Step 5: Pull Python Image from Docker Hub
+sudo docker pull python
+
+
+Step 6: Verify Downloaded Images
+sudo docker images
+
+
+Step 7: Create and Run Docker Container
+sudo docker run -dit --name py python
+
+
+Step 8: Check Running Containers
+sudo docker ps
+
+
+Step 9: Open Python Inside Container
+sudo docker exec -it py python3
+
+
+Step 10: Execute Python Program
+
+a = 10
+b = 20
+print("Addition =", a + b)
+
+
+Step 11: Exit Python
+exit()
+
+
+Step 12: Stop Container
+sudo docker stop py
+
+
+Step 13: Remove Container
+sudo docker container rm py
+
+
+Step 14: Check Docker Images
+sudo docker images
+
+
+Step 15: Remove Docker Image
+sudo docker image rm IMAGE_ID
+
+
+Example:
+sudo docker image rm 786d12398a4b
